@@ -1,2 +1,2 @@
 Welcome to the hello-Github wiki!
-![](/storage/emulated/0/SHAREit/pictures/IMG_20210126_071305.jpg)
+storage/emulated/0/Pictures/Messenger/received_2564821653813997.jpeg
